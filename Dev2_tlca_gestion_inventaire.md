@@ -30,36 +30,36 @@ Fonctionnalités SMART du programme
 
 
 Consolider ces fichiers en une base unique:
--Le fichier consolidé contient toutes les lignes valides issues des fichiers d'entrée
--Le fichier consolidé est donné dans un répertoires spécifique
--Le fichier consolidé est manipulé avec la class CVS_manager
--Les fichier a consolidé sont présent dans un répertoire spécifique 
--Les fichier à consolidé sont manipulé avec la class CVS_manager
--Les erreurs sont gérer par les exception les plus adapter / des exceptions personnalisé si nécessaire
--Csv_manager dépend directement des commandes spécifier dans les CLI
--Les class 
--La class Commerce sera la spécification d'un commerce qui feras une utilisation de dépendances de CSV_manager
--Les class Commerce et CSV_manager utiliserons des méthode @property pour manipuler leurs attributs privées
--Rendue en CLI de la complétion de l'opération
+- Le fichier consolidé contient toutes les lignes valides issues des fichiers d'entrée
+- Le fichier consolidé est donné dans un répertoires spécifique
+- Le fichier consolidé est manipulé avec la class CVS_manager
+- Les fichier a consolidé sont présent dans un répertoire spécifique 
+- Les fichier à consolidé sont manipulé avec la class CVS_manager
+- Les erreurs sont gérer par les exception les plus adapter / des exceptions personnalisé si nécessaire
+- Csv_manager dépend directement des commandes spécifier dans les CLI
+- Les class 
+- La class Commerce sera la spécification d'un commerce qui feras une utilisation de dépendances de CSV_manager
+- Les class Commerce et CSV_manager utiliserons des méthode @property pour manipuler leurs attributs privées
+- Rendue en CLI de la complétion de l'opération
 
 
 Recherche de données dans un fichier CSV
--Utilise le query utilisateur pour trouver les éléments correspondant a leurs CLI
--les fichier consolidé seront par default tester en premier si aucun fichier consolidé ne correspond alors la query se ferras sur les fichier input si aucuns fichier input ne correspond alors une erreur est lever 
--Le programme permet d'effectuer des recherches dans un fichier CSV, avec des query par catégorie, plage de prix, ou par mot-clé.
--Gestions de erreurs avec exception personnaliser si nécessaires
--La class Commerce sera la spécification d'un commerce qui feras une utilisation de dépendances de CSV_manager
--Les class Commerce et CSV_manager utiliserons des methode @property pour manipuler leurs attributs privées
--Rendue en CLI de la complétion et du résultat de la query
+- Utilise le query utilisateur pour trouver les éléments correspondant a leurs CLI
+- les fichier consolidé seront par default tester en premier si aucun fichier consolidé ne correspond alors la query se ferras sur les fichier input si aucuns fichier input ne correspond alors une erreur est lever 
+- Le programme permet d'effectuer des recherches dans un fichier CSV, avec des query par catégorie, plage de prix, ou par mot-clé.
+- Gestions de erreurs avec exception personnaliser si nécessaires
+- La class Commerce sera la spécification d'un commerce qui feras une utilisation de dépendances de CSV_manager
+- Les class Commerce et CSV_manager utiliserons des methode @property pour manipuler leurs attributs privées
+- Rendue en CLI de la complétion et du résultat de la query
 
 Génération de rapports récapitulatifs
--Gestions de erreurs avec exception personnaliser si nécessaires
--La class Commerce sera la spécification d'un commerce qui feras une utilisation de dépendances de CSV_manager
--Les class Commerce et CSV_manager utiliserons des méthode @property pour manipuler leurs attributs privées
--Le rapport sera données dans un répertoire spécifiques !
--Sur bases du CLI et sur base du fichier CSV:
-	-un fichier récapitulative et formaté pour la lisibilité sera rendue
--Rendue en CLI de la complétion
+- Gestions de erreurs avec exception personnaliser si nécessaires
+- La class Commerce sera la spécification d'un commerce qui feras une utilisation de dépendances de CSV_manager
+- Les class Commerce et CSV_manager utiliserons des méthode @property pour manipuler leurs attributs privées
+- Le rapport sera données dans un répertoire spécifiques !
+- Sur bases du CLI et sur base du fichier CSV:
+	- un fichier récapitulative et formaté pour la lisibilité sera rendue
+- Rendue en CLI de la complétion
 
 
 ### **proposé par chatgp** sur bases de mes promptes
