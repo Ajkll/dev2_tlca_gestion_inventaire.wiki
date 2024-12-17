@@ -63,35 +63,61 @@ Génération de rapports récapitulatifs
 
 
 ### **proposé par chatgp** sur bases de mes promptes
+
 Fonctionnalités SMART du programme
 
+
 Consolidation de fichiers CSV
+
     - Spécifique : Le programme permet de combiner plusieurs fichiers CSV en un seul fichier consolidé, en vérifiant la validité des données d'entrée.
+
     - Mesurable : Le fichier consolidé contient toutes les lignes valides issues des fichiers d'entrée, avec les colonnes unifiées. Le résultat est sauvegardé avec un nom spécifique fourni par l'utilisateur.
+
     - Atteignable : Cette fonctionnalité est réalisable avec la commande consolidate en ligne de commande et nécessite les noms des fichiers d'entrée.
+
     - Pertinent : Cette consolidation est essentielle pour regrouper des données fragmentées en un fichier unique pour une analyse plus facile.
+
     - Temporel : L'opération doit être terminée en moins de 5 secondes pour un total de 10 000 lignes réparties sur plusieurs fichiers.
 
+
 Recherche de données dans un fichier CSV
+
     - Spécifique : Le programme permet d'effectuer des recherches avancées dans un fichier CSV, avec des options de filtrage par catégorie, plage de prix, ou par mot-clé.
+
     - Mesurable : Les résultats sont affichés dans le terminal et correspondent strictement aux critères définis par l'utilisateur (par exemple, "produits de la catégorie X avec un prix entre Y et Z").
+
     - Atteignable : La commande search permet de spécifier ces filtres, et les résultats sont produits directement dans la console.
+
     - Pertinent : Cette recherche ciblée facilite l'extraction d'informations pertinentes dans des bases de données CSV volumineuses.
+
     - Temporel : La recherche doit s'effectuer en moins de 3 secondes pour un fichier contenant jusqu'à 5 000 lignes.
 
+
 Génération de rapports récapitulatifs
+
     - Spécifique : Le programme génère un rapport détaillé ou synthétique des données d'un fichier CSV, incluant des statistiques telles que le nombre de produits, la quantité totale, et la valeur monétaire totale.
+
     - Mesurable : Le rapport est sauvegardé dans un fichier texte nommé par l'utilisateur, avec un format clair et bien structuré.
+
     - Atteignable : Cette fonctionnalité est activée via la commande report, et l'option --summary permet d'ajouter une description détaillée des produits.
+
     - Pertinent : Les rapports aident à obtenir une vue d'ensemble claire et rapide des données commerciales.
+
     - Temporel : La génération du rapport doit être complétée en moins de 2 secondes pour un fichier de 2 000 lignes.
 
+
 Gestion des exceptions et validation des données
+
     - Spécifique : Le programme intègre des mécanismes robustes pour détecter et gérer les erreurs, telles que les fichiers introuvables, les colonnes manquantes, ou les données mal formées.
+
     - Mesurable : Chaque erreur est capturée et renvoie un message d’erreur clair à l'utilisateur.
+
     - Atteignable : Ces vérifications sont intégrées dans toutes les opérations, comme la lecture, l’écriture, et le traitement des données CSV.
+
     - Pertinent : Ces validations garantissent la fiabilité des résultats et préviennent les erreurs de manipulation.
+
     - Temporel : Les messages d’erreur sont renvoyés instantanément dès la détection d’un problème.
+
 
 
 note: voici les fonctionnalité smart proposé à chatgpt et par moi même 
