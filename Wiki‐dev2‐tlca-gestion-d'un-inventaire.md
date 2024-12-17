@@ -1,4 +1,4 @@
-#wiki : dev2_tlca_gestion_inventaire
+# wiki : dev2_tlca_gestion_inventaire
 Bienvenue su ce wiki réaliser par mes soins pour vous présenter ce que j'ai développer en utilisant massivement chatgpt comme autoriser dans les consignes .
 Exercices réalisés par chatgpt et superviser par Alexis Jacobs:
 
