@@ -37,7 +37,6 @@ Consolider ces fichiers en une base unique:
 - Les fichier à consolidé sont manipulé avec la class CVS_manager
 - Les erreurs sont gérer par les exception les plus adapter / des exceptions personnalisé si nécessaire
 - Csv_manager dépend directement des commandes spécifier dans les CLI
-- Les class 
 - La class Commerce sera la spécification d'un commerce qui feras une utilisation de dépendances de CSV_manager
 - Les class Commerce et CSV_manager utiliserons des méthode @property pour manipuler leurs attributs privées
 - Rendue en CLI de la complétion de l'opération
