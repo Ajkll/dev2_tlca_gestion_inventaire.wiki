@@ -198,7 +198,7 @@ Les test sont présenter dans la vidéo : mais sont présent ici pour votre lect
 il s'agit de test unitaire créer avec mes prompt par chatgpt! 
 
 
-![CI Status](https://github.com/Ajkll/dev2_tlca_gestion_inventaire/actions/workflows/test.yml/badge.svg) 
+Résultats des tests : ![CI Status](https://github.com/Ajkll/dev2_tlca_gestion_inventaire/actions/workflows/test.yml/badge.svg) 
 
 # Utilisation de l'IA CHATGPT et Codéiume
 
