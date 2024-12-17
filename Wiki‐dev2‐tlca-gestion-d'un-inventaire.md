@@ -228,3 +228,10 @@ Finalement veuillez trouver la vidéo de démonstration de 2:40 minutes environs
 
 
  - https://youtu.be/AsGnaiXXVds
+
+
+# Schéma UML
+
+- https://github.com/Ajkll/dev2_tlca_gestion_inventaire/blob/main/.drawio
+
+note : ce schéma est trés simple mais il n'y a pas plus d'implication coté object si on ignores les classes Exception ou Argparse
