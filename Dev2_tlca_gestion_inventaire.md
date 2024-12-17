@@ -187,13 +187,13 @@ exemple: `(venv) koko@koko:~/dev2_tlca$ pytest --cov=src --cov-report=htmlxdg-op
 
 Voila merci pour votre attention et veuillez m'excuser si ces ajoute (volontaire de ma part n'était pas pertinent )
 
-Veuillez trouver le code ici pour de plus amples précision : ![Version](https://img.shields.io/badge/Version-1.0-blue) ![Status](https://img.shields.io/badge/Status-Stable-green)  ![lien-code](https://github.com/Ajkll/dev2_tlca_gestion_inventaire) 
+Veuillez trouver le code ici pour de plus amples précision : ![Version](https://img.shields.io/badge/Version-1.0-blue) ![Status](https://img.shields.io/badge/Status-Stable-green)  [lien-code](https://github.com/Ajkll/dev2_tlca_gestion_inventaire) 
 
 # Tests effectuer 
 
 Les test sont présenter dans la vidéo : mais sont présent ici pour votre lecture:
 
-![Version](https://img.shields.io/badge/Version-1.0-blue) ![Status](https://img.shields.io/badge/Status-Stable-green) ![lien-test](https://github.com/Ajkll/dev2_tlca_gestion_inventaire/tree/main/tests) 
+![Version](https://img.shields.io/badge/Version-1.0-blue) ![Status](https://img.shields.io/badge/Status-Stable-green) [lien-test](https://github.com/Ajkll/dev2_tlca_gestion_inventaire/tree/main/tests) 
 
 il s'agit de test unitaire créer avec mes prompt par chatgpt! 
 
