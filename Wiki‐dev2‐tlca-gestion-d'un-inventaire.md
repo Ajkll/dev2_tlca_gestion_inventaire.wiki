@@ -183,6 +183,19 @@ exemple: `(venv) koko@koko:~/dev2_tlca$ pytest --cov=src --cov-report=htmlxdg-op
 
 - Click pour la gestion des commandes CLI 
 
+- Des logs pour maintenir un environnement avec un historique et pour aidée a réparer le programme
+
+le fichier de logs : 
+![image](https://github.com/user-attachments/assets/2b14f7db-be92-4609-b5d9-e9d7f18f0e81)
+
+le fichier de paramétrage de nos logs :
+
+![image](https://github.com/user-attachments/assets/8bbcf7ff-d37d-4a95-8abe-b6adee625fc7)
+
+des logs pour les erreur et les opérations de routines:
+
+![image](https://github.com/user-attachments/assets/f8359349-9953-4ac7-9b2f-dd5d8d43b1a3)
+
 
 Voila merci pour votre attention et veuillez m'excuser si ces ajoute (volontaire de ma part n'était pas pertinent )
 
