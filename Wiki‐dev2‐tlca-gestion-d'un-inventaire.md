@@ -188,6 +188,10 @@ Voila merci pour votre attention et veuillez m'excuser si ces ajoute (volontaire
 
 Veuillez trouver le code ici pour de plus amples précision : ![Version](https://img.shields.io/badge/Version-1.0-blue) ![Status](https://img.shields.io/badge/Status-Stable-green)  [lien-code](https://github.com/Ajkll/dev2_tlca_gestion_inventaire) 
 
+ou ici pour la version interactive shell :
+
+lien vers le code version interactive shell: https://github.com/Ajkll/dev2_interactive_version
+
 # Tests effectuer 
 
 Les test sont présenter dans la vidéo : mais sont présent ici pour votre lecture:
@@ -224,11 +228,15 @@ ect...
 
 # Vidéo de démonstration des tests unitaires et des fonctionnalité 
 
-Finalement veuillez trouver la vidéo de démonstration de 2:40 minutes environs ci-dessous : 
+Finalement veuillez trouver la vidéo de démonstration de 2:40 et 1 minute environs ci-dessous : 
 
-
+vidéo shell non interactive :
  - https://youtu.be/AsGnaiXXVds
 
+vidéo shell interactive : 
+ - https://www.youtube.com/watch?v=Ogfm7BpINbg
+
+lien vers le code version interactive shell: https://github.com/Ajkll/dev2_interactive_version
 
 # Schéma UML
 
